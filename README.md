@@ -78,14 +78,6 @@ Rolling-Ball-3D/
 6. Open the main scene from `Assets/Scenes/`.
 7. Press Play.
 
-## 📸 Screenshots
-
-Add screenshots of:
-- Main menu
-- Gameplay
-- Checkpoint system
-- Pause menu
-- Win screen
 
 ## 👨‍💻 Developer
 
