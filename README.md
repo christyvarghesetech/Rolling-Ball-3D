@@ -68,6 +68,14 @@ Rolling-Ball-3D/
 └── README.md
 ```
 
+##📸 Screenshots:
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 204451" src="https://github.com/user-attachments/assets/c4ea87ab-00d3-4ccd-b749-0d0a82a5ee64" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 205200" src="https://github.com/user-attachments/assets/377aa739-db43-454b-a3f8-75d5802b1e15" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 205044" src="https://github.com/user-attachments/assets/a2f670ce-a546-4e4c-85bb-06e73d97709a" />
+
+
+
+
 ## 🚀 How to Run the Project
 
 1. Clone this repository.
@@ -77,7 +85,7 @@ Rolling-Ball-3D/
 5. Open it using Unity 6.
 6. Open the main scene from `Assets/Scenes/`.
 7. Press Play.
-
+   
 
 ## 👨‍💻 Developer
 
